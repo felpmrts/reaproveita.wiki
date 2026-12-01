@@ -65,22 +65,22 @@ Escolhemos desenvolver o **Reaproveita** por três motivos principais:
 > **Espaço reservado para os prints das telas do sistema em funcionamento:**
 
 ### 4.1. Landing Page e Autenticação (`/`, `/login`, `/register`)
-`[INSERIR PRINT 01: Página Inicial (Landing Page) ou Hub de Ferramentas logado]`
-`[INSERIR PRINT 02: Tela de Login / Cadastro de Usuário]`
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9cf832b7-b56b-489e-be84-cd02686bbc43" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d398191c-fbe8-40ac-8d65-68e17e3ec3e1" />
 
 ### 4.2. Catálogo Inteligente e Detalhes do Lote (`/explorar`, `/lotes/[id]`)
-`[INSERIR PRINT 03: Catálogo /explorar com filtros combinados, selos de urgência e distância]`
-`[INSERIR PRINT 04: Página de Detalhes do Lote (/lotes/[id]) com modal de confirmação de reserva]`
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f0361daa-3ac8-4fe5-8e03-3a99d5c0039f" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c300216c-8548-4dd2-ad3c-aa58729b6edf" />
 
 ### 4.3. Painel do Receptor (`/painel/receptor`)
-`[INSERIR PRINT 05: Painel do Receptor exibindo reservas ativas, código de coleta, ação de cancelar e aba de histórico]`
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/14e2ddbe-c77d-4593-b934-5bb031292838" />
 
 ### 4.4. Painel do Doador e Operação de Retiradas (`/painel/doador`, `/painel/doador/lotes`, `/painel/doador/reservas`)
-`[INSERIR PRINT 06: Painel do Doador com Dashboard de Impacto (publicados, reservados, resgatados) e estabelecimentos]`
-`[INSERIR PRINT 07: Tela de Reservas Recebidas (/painel/doador/reservas) com botão Confirmar Retirada e confirmação por código]`
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/106548d8-8214-450b-8e7e-3140eb229026" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a0baa1b8-57fe-4ac2-ab61-a9b0a9376b32" />
 
 ### 4.5. Painel Administrativo (`/painel/admin`)
-`[INSERIR PRINT 08: Console Administrativo (/painel/admin) com métricas globais, moderação de estabelecimentos e trilha de auditoria]`
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cd8a273d-1970-4960-a771-8605eaf5df59" />
 
 ---
 
