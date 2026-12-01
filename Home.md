@@ -62,25 +62,31 @@ Escolhemos desenvolver o **Reaproveita** por três motivos principais:
 
 ## 4. Telas do Sistema (Prints)
 
-> **Espaço reservado para os prints das telas do sistema em funcionamento:**
-
 ### 4.1. Landing Page e Autenticação (`/`, `/login`, `/register`)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9cf832b7-b56b-489e-be84-cd02686bbc43" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d398191c-fbe8-40ac-8d65-68e17e3ec3e1" />
+
+![Landing Page do Reaproveita](https://github.com/user-attachments/assets/9cf832b7-b56b-489e-be84-cd02686bbc43)
+
+![Tela de Login e Cadastro](https://github.com/user-attachments/assets/d398191c-fbe8-40ac-8d65-68e17e3ec3e1)
 
 ### 4.2. Catálogo Inteligente e Detalhes do Lote (`/explorar`, `/lotes/[id]`)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f0361daa-3ac8-4fe5-8e03-3a99d5c0039f" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c300216c-8548-4dd2-ad3c-aa58729b6edf" />
+
+![Catálogo de Ofertas com Filtros e Urgência](https://github.com/user-attachments/assets/f0361daa-3ac8-4fe5-8e03-3a99d5c0039f)
+
+![Página de Detalhes do Lote e Reserva](https://github.com/user-attachments/assets/c300216c-8548-4dd2-ad3c-aa58729b6edf)
 
 ### 4.3. Painel do Receptor (`/painel/receptor`)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/14e2ddbe-c77d-4593-b934-5bb031292838" />
+
+![Painel do Receptor — Minhas Reservas e Histórico](https://github.com/user-attachments/assets/14e2ddbe-c77d-4593-b934-5bb031292838)
 
 ### 4.4. Painel do Doador e Operação de Retiradas (`/painel/doador`, `/painel/doador/lotes`, `/painel/doador/reservas`)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/106548d8-8214-450b-8e7e-3140eb229026" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a0baa1b8-57fe-4ac2-ab61-a9b0a9376b32" />
+
+![Painel do Doador — Dashboard de Impacto e Estabelecimentos](https://github.com/user-attachments/assets/106548d8-8214-450b-8e7e-3140eb229026)
+
+![Reservas Recebidas e Confirmação de Retirada Presencial](https://github.com/user-attachments/assets/a0baa1b8-57fe-4ac2-ab61-a9b0a9376b32)
 
 ### 4.5. Painel Administrativo (`/painel/admin`)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cd8a273d-1970-4960-a771-8605eaf5df59" />
+
+![Console Administrativo — Métricas Globais, Moderação e Auditoria](https://github.com/user-attachments/assets/cd8a273d-1970-4960-a771-8605eaf5df59)
 
 ---
 
