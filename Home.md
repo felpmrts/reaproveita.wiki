@@ -64,15 +64,15 @@ Escolhemos desenvolver o **Reaproveita** por três motivos principais:
 
 ### 4.1. Landing Page e Autenticação (`/`, `/login`, `/register`)
 
-<img width="1365" height="768" alt="image" src="https://github.com/user-attachments/assets/dcb363f8-0104-415a-8985-cb16a61daa4f" />
+![Landing Page do Reaproveita](https://github.com/user-attachments/assets/dcb363f8-0104-415a-8985-cb16a61daa4f)
 
 ![Tela de Login e Cadastro](https://github.com/user-attachments/assets/d398191c-fbe8-40ac-8d65-68e17e3ec3e1)
 
 ### 4.2. Catálogo Inteligente e Detalhes do Lote (`/explorar`, `/lotes/[id]`)
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/af0a8ecd-7287-4735-a9ec-df734e240446" />
+![Catálogo de Ofertas com Filtros e Urgência](https://github.com/user-attachments/assets/af0a8ecd-7287-4735-a9ec-df734e240446)
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f12877e6-b22a-4d65-b81e-a78a2a8e607a" />
+![Página de Detalhes do Lote e Reserva](https://github.com/user-attachments/assets/f12877e6-b22a-4d65-b81e-a78a2a8e607a)
 
 ### 4.3. Painel do Receptor (`/painel/receptor`)
 
@@ -80,13 +80,13 @@ Escolhemos desenvolver o **Reaproveita** por três motivos principais:
 
 ### 4.4. Painel do Doador e Operação de Retiradas (`/painel/doador`, `/painel/doador/lotes`, `/painel/doador/reservas`)
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d66f4f80-2caa-4c58-b19c-eb431efdaf48" />
+![Painel do Doador — Dashboard de Impacto e Estabelecimentos](https://github.com/user-attachments/assets/d66f4f80-2caa-4c58-b19c-eb431efdaf48)
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/118c30ad-4614-49c7-b504-66c1413782a7" />
+![Reservas Recebidas e Confirmação de Retirada Presencial](https://github.com/user-attachments/assets/118c30ad-4614-49c7-b504-66c1413782a7)
 
 ### 4.5. Painel Administrativo (`/painel/admin`)
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/43404503-67b8-45d7-829d-ee5a00490650" />
+![Console Administrativo — Métricas Globais, Moderação e Auditoria](https://github.com/user-attachments/assets/43404503-67b8-45d7-829d-ee5a00490650)
 
 ---
 
