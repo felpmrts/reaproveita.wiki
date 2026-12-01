@@ -70,11 +70,10 @@ A equipe é composta por **6 integrantes**, com papéis definidos segundo o Scru
 
 ### 3.3. Gráficos Burndown e Relatórios do Jira
 
-`[INSERIR PRINT 09: Visão geral dos Relatórios do Jira — Work items by status/type/assignee (111 tickets) e tendências de conclusão]`
-`[INSERIR PRINT 10: Gráfico Burndown da Sprint 2 (Jira)]`
-`[INSERIR PRINT 11: Gráfico Burndown da Sprint 3 (Jira)]`
-`[INSERIR PRINT 12: Gráfico Burndown da Sprint 4 (Jira)]`
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/36a3fe83-aebf-482d-8a11-a38b0227f0e2" />
+<img width="1583" height="743" alt="image" src="https://github.com/user-attachments/assets/9a17a802-5024-4b9e-bae1-16a46fd0852c" />
+<img width="1583" height="743" alt="image" src="https://github.com/user-attachments/assets/8b0b9422-f4b3-4fd4-94e4-fc7c72898fc0" />
+<img width="1583" height="743" alt="image" src="https://github.com/user-attachments/assets/4f92fef5-7c1a-4560-aa84-59b3f0006c3c" />
 ---
 
 ## 4. Análise de Transbordos de Tarefas
@@ -90,8 +89,11 @@ Durante a execução das 4 Sprints, a equipe priorizou fechar todas as dependên
 ## 5. Backlog Inicial vs. Backlog Final
 
 ### Evidências do Jira
-`[INSERIR PRINT 13: Print do Backlog Inicial no Jira (Sprint 1 / E1)]`
-`[INSERIR PRINT 14: Print do Backlog Final / Scrum Board no Jira (pós-Sprint 4, com todas as histórias concluídas)]`
+<img width="1308" height="747" alt="image" src="https://github.com/user-attachments/assets/8f43a619-f7ea-43d5-ae49-411c35ed7a6d" />
+<img width="1308" height="747" alt="image" src="https://github.com/user-attachments/assets/3a341b9a-f30b-4a7d-bdda-116eeb4ebaf4" />
+
+<img width="1624" height="763" alt="image" src="https://github.com/user-attachments/assets/4d924bc7-2f98-40a2-b1f6-21323fcb8c5c" />
+<img width="1636" height="244" alt="image" src="https://github.com/user-attachments/assets/cda57754-5515-45a7-a55e-3ea51b9c8c36" />
 
 ### Discussão: O que foi planejado inicialmente foi totalmente executado?
 
