@@ -64,7 +64,8 @@ Escolhemos desenvolver o **Reaproveita** por três motivos principais:
 
 ### 4.1. Landing Page e Autenticação (`/`, `/login`, `/register`)
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2afd6088-6e6a-4c76-98f3-48b1d1c0b915" />
+<img width="1365" height="768" alt="image" src="https://github.com/user-attachments/assets/dcb363f8-0104-415a-8985-cb16a61daa4f" />
+
 ![Tela de Login e Cadastro](https://github.com/user-attachments/assets/d398191c-fbe8-40ac-8d65-68e17e3ec3e1)
 
 ### 4.2. Catálogo Inteligente e Detalhes do Lote (`/explorar`, `/lotes/[id]`)
