@@ -70,9 +70,9 @@ Escolhemos desenvolver o **Reaproveita** por três motivos principais:
 
 ### 4.2. Catálogo Inteligente e Detalhes do Lote (`/explorar`, `/lotes/[id]`)
 
-![Catálogo de Ofertas com Filtros e Urgência](https://github.com/user-attachments/assets/f0361daa-3ac8-4fe5-8e03-3a99d5c0039f)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/af0a8ecd-7287-4735-a9ec-df734e240446" />
 
-![Página de Detalhes do Lote e Reserva](https://github.com/user-attachments/assets/c300216c-8548-4dd2-ad3c-aa58729b6edf)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f12877e6-b22a-4d65-b81e-a78a2a8e607a" />
 
 ### 4.3. Painel do Receptor (`/painel/receptor`)
 
@@ -80,13 +80,13 @@ Escolhemos desenvolver o **Reaproveita** por três motivos principais:
 
 ### 4.4. Painel do Doador e Operação de Retiradas (`/painel/doador`, `/painel/doador/lotes`, `/painel/doador/reservas`)
 
-![Painel do Doador — Dashboard de Impacto e Estabelecimentos](https://github.com/user-attachments/assets/106548d8-8214-450b-8e7e-3140eb229026)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d66f4f80-2caa-4c58-b19c-eb431efdaf48" />
 
-![Reservas Recebidas e Confirmação de Retirada Presencial](https://github.com/user-attachments/assets/a0baa1b8-57fe-4ac2-ab61-a9b0a9376b32)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/118c30ad-4614-49c7-b504-66c1413782a7" />
 
 ### 4.5. Painel Administrativo (`/painel/admin`)
 
-![Console Administrativo — Métricas Globais, Moderação e Auditoria](https://github.com/user-attachments/assets/cd8a273d-1970-4960-a771-8605eaf5df59)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/43404503-67b8-45d7-829d-ee5a00490650" />
 
 ---
 
