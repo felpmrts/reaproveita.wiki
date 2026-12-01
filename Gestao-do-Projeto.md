@@ -34,7 +34,7 @@ A equipe é composta por **6 integrantes**, com papéis definidos segundo o Scru
 | **Renan Cesar Vieira Mallagoli** | `RenanMallagoli` | **Desenvolvedor Full-Stack** & Documentação | ST03 (gerenciamento de perfil + validação de segurança contra ID manipulation), ST16 (cancelamento de reserva com estorno atômico e histórico), ST18 (gerenciamento de reservas recebidas pelo doador), ST19 (confirmação de retirada presencial idempotente e indicadores de impacto) e Wiki do projeto. |
 | **Lara Machado Barbosa** | `larazquad` | **Desenvolvedora Full-Stack** & Qualidade (QA) | ST02 (autenticação, login, logout e gestão de sessão), ST12/ST14 (cálculo de distância/proximidade e motor de urgência), ST20 (histórico de operações) e ST21 (dashboard de impacto do doador). |
 | **Rhyan Videira Barros Guidastre** | `zRhYaN` | **Desenvolvedor Backend** & Segurança (RBAC) | ST04 (controle de acesso baseado em papéis — RBAC, `src/middleware.ts`, guardas de servidor e testes de autorização). |
-| **João Marcos de Oliveira** *(conferir sobrenome)* | `Joaom` | **Desenvolvedor Full-Stack** (Governança & Estabelecimentos) | ST05 (`SCRUM-16` — cadastro de estabelecimento comercial), ST22 (`SCRUM-41` — console administrativo de moderação) e ST23 (`SCRUM-42` — dashboard administrativo global). |
+| **João Marcos de Oliveira Silva**  | `Joaom` | **Desenvolvedor Full-Stack** (Governança & Estabelecimentos) | ST05 (`SCRUM-16` — cadastro de estabelecimento comercial), ST22 (`SCRUM-41` — console administrativo de moderação) e ST23 (`SCRUM-42` — dashboard administrativo global). |
 
 ---
 
